@@ -1,0 +1,2 @@
+# notifyIG
+ai notification intelligence
